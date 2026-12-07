@@ -218,3 +218,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local syllabus and calendar data
+*.ics
+.env
+syllabi/
+.streamlit/secrets.toml
